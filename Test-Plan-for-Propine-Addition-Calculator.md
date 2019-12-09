@@ -14,14 +14,17 @@ Web Site
 Propine Addition Calculator Version 1
 
 ### Features to be Tested:
+* Smoke Test,System Testing 
 * Functional Testing
+* Integration Testing 
 * API Testing 
 
 ### Features Not to Be Tested:
 * Non Functional testing like stress, performance
+* Database structures, Unit Testing 
+*  Install/Uninstall Testing
 
 ### Approach:
-
 1. Calculation using Manual Testing - Black Box Testing 
 * Equivalence Partitioning - Valid and invalid input values
 * Boundary Value Analysis - The valid and invalid ranges 
@@ -43,41 +46,58 @@ Propine Addition Calculator Version 1
 * Test Plan 
 * Test Cases
 * Test Scripts
+* Error logs and execution logs
 * Defect/Enhancement Logs
 * Test Reports
+* Test Design specifications
+* Test Traceability Matrix
+* Installation/ Test procedures guidelines
+* Release notes
 
 ### Test Environment:
-Addition Calculator is Web application 
+* Addition Calculator is Web application 
+* Internet Connection and Browsers 
 
-### Estimate:
-Provide a summary of test estimates (cost or effort) and/or provide a link to the detailed estimation.
+### Risks And Mitigation:
+* lack the required skills for Web application testing - Plan training course to skill up 
+* The project schedule is too tight- Test Priority for the testing activities 
+* Test Manager has poor management skill -Leadership Training
+* Employees' productivity issues - Encourage and inspire team to greater effort 
+* Wrong budget estimate and cost overruns -Scope define before beginning of work,Measure Progress and communicate and get feedback from the Management 
 
-### Schedule:
+### Resource Planing 
+1. Human Resource 
+* Test Manager/ Lead - Manage and Direct QA Team and allocate appropriate resources 
+* Tester - Identify correct test techniques and tools, Prepare and Execute Test Cases 
+* Developer in Test - Create unit test cases, test program 
+* Test Administrator - Test Environment Setup and assets are managed and maintained
+2. System Resource
+* Server -Web server, Database server, and application server/ Cloud 
+* Test tool -Selenium , Appium 
+* Network - Internet and LAN
+* Computer - PC to connect web server 
 
-    Provide a summary of the schedule, specifying key test milestones, and/or provide a link to the detailed schedule.
-
-### Staffing and Training Needs:
-
-    Specify staffing needs by role and required skills.
-    Identify training that is necessary to provide those skills, if not already acquired.
-
-### Responsibilities:
-
-    List the responsibilities of each team/role/individual.
-
-### Risks:
-
-    List the risks that have been identified.
-    Specify the mitigation plan and the contingency plan for each risk.
+### Schedule and Estimation
+* Create the test cases -4 hours with one QA Engineer
+* Test Case review -1 hours with one Senior QA Engineer/ Test Lead 
+* Perform Test Execution -4 hours with one QA Engineer
+* Bug Reporting -1 hours with one QA Engineer
+* Test Report - 2 hours with one QA Engineer
+* Test Delivery - 2 hours with one QA Engineer
+* 1 hour Buffer time 
+* Total Estimation - 15 Hours man-hour 
+* Cost Of engineers, senior engineers and leads 
+* Cost of Servers(web server, database server, and application serve), Test tool , Network , Computer
 
 ### Assumptions and Dependencies:
-
-    List the assumptions that have been made during the preparation of this plan.
-    List the dependencies.
+* All the required parties are available when testing time , No unplanned leaves 
+* Skilled and Experience employees are available in the team 
+* Team performance is high
+* Budget limitations
+* Schedule dates accuracy 
+* Testing Environment is perfect with speed network
 
 ### Approvals:
-
-    Specify the names and roles of all persons who must approve the plan.
-    Provide space for signatures and dates. (If the document is to be printed.)
-
+* Test Manager Approval / Date 
+* Delivery Manager Approval /Date
 
