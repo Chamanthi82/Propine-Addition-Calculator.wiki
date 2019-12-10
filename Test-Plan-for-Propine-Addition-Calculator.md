@@ -73,7 +73,7 @@ Propine Addition Calculator Version 1
 * Test Administrator - Test Environment Setup and assets are managed and maintained
 2. System Resource
 * Server -Web server, Database server, and application server/ Cloud 
-* Test tool -Selenium 3
+* Test tool -Selenium 3,Testrail, JIRA, continuous integration of UI tests with TeamCity
 * Network - Internet and LAN
 * Computer - PC to connect web server 
 
