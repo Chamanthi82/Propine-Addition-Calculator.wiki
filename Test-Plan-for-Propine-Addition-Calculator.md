@@ -73,7 +73,7 @@ Propine Addition Calculator Version 1
 * Test Administrator - Test Environment Setup and assets are managed and maintained
 2. System Resource
 * Server -Web server, Database server, and application server/ Cloud 
-* Test tool -Selenium 3,Testrail, JIRA, continuous integration of UI tests with TeamCity
+* Test tool -Selenium 3,Testrail, JIRA, continuous integration of UI tests with TeamCity, Build tests from Visual Studio 2017
 * Network - Internet and LAN
 * Computer - PC to connect web server 
 
@@ -87,7 +87,7 @@ Propine Addition Calculator Version 1
 * 1 hour Buffer time 
 * Total Estimation - 15 Hours man-hour 
 * Cost Of engineers, senior engineers and leads 
-* Cost of Servers(web server, database server, and application serve), Test tool , Network , Computer
+* Cost of Servers(web server, database server, and application serve), Network , Computer
 
 ### Assumptions and Dependencies:
 * All the required parties are available when testing time , No unplanned leaves 
