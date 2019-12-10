@@ -2,7 +2,7 @@
 
 
 ## Project Name : Propine Addition Calculator
-# 08/12/2019
+# Created date: 08/12/2019
 
 ### Introduction:
 This document is a high level overview defining testing strategy for the Addition calculator required to adding numbers. The purpose of the document is to analyze the business requirements to test and to examine the software, and to define the implemented quality regarding the requirement.
