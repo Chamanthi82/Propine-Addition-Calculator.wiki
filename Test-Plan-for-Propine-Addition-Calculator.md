@@ -65,15 +65,15 @@ Propine Addition Calculator Version 1
 * Employees' productivity issues - Encourage and inspire team to greater effort 
 * Wrong budget estimate and cost overruns -Scope define before beginning of work,Measure Progress and communicate and get feedback from the Management 
 
-### Resource Planing 
-1. Human Resource 
+### Resource Planing
+1. Human Resource
 * Test Manager/ Lead - Manage and Direct QA Team and allocate appropriate resources 
 * Tester - Identify correct test techniques and tools, Prepare and Execute Test Cases 
 * Developer in Test - Create unit test cases, test program 
 * Test Administrator - Test Environment Setup and assets are managed and maintained
 2. System Resource
 * Server -Web server, Database server, and application server/ Cloud 
-* Test tool -Selenium , Appium 
+* Test tool -Selenium 3
 * Network - Internet and LAN
 * Computer - PC to connect web server 
 
